@@ -31,7 +31,11 @@
 
         const flag = el("div", "flag-thumbnail");
         const img = el("img");
-        img.src = `https://flagcdn.com/w160/${track.code}.png`;
+        if (track.code && (track.code.includes("/") || track.code.startsWith("http"))) {
+            img.src = track.code;
+        } else if (track.code) {
+            img.src = `https://flagcdn.com/w160/${track.code}.png`;
+        }
         img.alt = `Flag of ${track.country}`;
         img.onerror = () => { img.style.display = "none"; };
         flag.appendChild(img);
