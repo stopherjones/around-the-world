@@ -14,10 +14,26 @@
       "style_note": "A modern Australian Christmas classic: summer heat, family, memory and a quietly moving alternative to snow-covered nostalgia."
     },
     {
+      "country": "Colombia",
+      "code": "co",
+      "track_name": "Lloro Sonriendo en Navidad (I cry while smiling at Christmas)",
+      "artist_name": "Meridian Brothers feat. Mau Gatiyo",
+      "spotify_uri": "https://open.spotify.com/track/5tsWre3JCrKm1zYpqFkbeN",
+      "style_note": "Colombia's Meridian Brothers have a lot of fun with this strange, cumbia-tainted Christmas tale, with echoes of 'Jingle Bells' and other Christmas classics hinted at, but never allowed to get too recognisable."
+    },
+    {
+      "country": "Finland",
+      "code": "fn",
+      "flag": "🇫🇷",
+      "track_name": "Jouluaattona Kännissä (On Christmas Eve)",
+      "artist_name": "Leevi and the leavings",
+      "spotify_uri": "https://open.spotify.com/track/2M8etSuUcRtQBrKpkoPAOS",
+      "style_note": "A uniquely Finnish song about a family where alcohol abuse ruins the Christmas mood."
+    },
+    {
       "country": "France",
       "code": "fr",
-      "flag": "🇫🇷",
-      "track_name": "Petit Papa Noël",
+      "track_name": "Petit Papa Noël (Little Father Christmas)",
       "artist_name": "Tino Rossi",
       "spotify_uri": "https://open.spotify.com/track/5FHMtswRpmTObVb9wnZWga",
       "style_note": "The greatest-selling French Christmas standard, recorded in 1946: a tender child's-eye view of Christmas Eve."
@@ -28,8 +44,33 @@
       "flag": "../images/hawaii.png",
       "track_name": "Mele Kalikimaka (Merry Christmas)",
       "artist_name": "Bing Crosby & The Andrews Sisters",
+      "spotify_uri": "https://open.spotify.com/track/1bjDn2g6VX62OB1Igw5cNo",
+      "style_note": "One of Iceland's most popular Christmas songs, about a child staring at a massive silver-wrapped present under the tree, wondering if it is a new bicycle."
+    },
+    {
+      "country": "Iceland",
+      "code": "is",
+      "track_name": "Jólahjól (Christmas bike)",
+      "artist_name": "Sniglabandið",
       "spotify_uri": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
       "style_note": "The definitive Hawaiian-themed Christmas song, written in 1949. It uses a Hawaiian rendering of the English greeting to create a distinctly Polynesian island feel."
+    },
+    {
+      "country": "India",
+      "code": "in",
+      "track_name": "Christmas Bhanga",
+      "artist_name": "Jassi Sidhu",
+      "spotify_uri": "https://open.spotify.com/track/1tQpy1dVnZYsdL3nU9Dc8f",
+      "style_note": "Taken from Christmas Karma, a film by British filmmaker Gurinder Chadha - a Bollywood-inspired take on the Dickens classic Christmas tale."
+    },
+    {
+      "country": "Ireland",
+      "code": "ie",
+      "flag": "🇮🇪",
+      "track_name": "Christmas Lullaby",
+      "artist_name": "Shane MacGowan & The Popes",
+      "spotify_uri": "https://open.spotify.com/track/5K3RoUoasCaHXRAnPLPzaP",
+      "style_note": "A reflective, folk-inflected Christmas moment from Shane MacGowan: rough-edged, passionate and bittersweet. Mostly bitter."
     },
     {
       "country": "Jamaica",
@@ -39,6 +80,57 @@
       "artist_name": "Harry Belafonte",
       "spotify_uri": "https://open.spotify.com/track/6UaWS7qkml4e420gFC59sw",
       "style_note": "The classic Caribbean Christmas song from the King of Calypso. Although often sung as a hymn, the song was originally written with a calypso rhythm."
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "flag": "🇯🇲",
+      "track_name": "Wish You a Merry Christmas",
+      "artist_name": "Jacob Miller",
+      "spotify_uri": "https://open.spotify.com/track/1rrw3D4IBr9ZzHXF3QmCDn",
+      "style_note": "A Jamaican reggae detour, with the relaxed rhythmic feel that makes even a Christmas song sound like a warm afternoon."
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "flag": "🇯🇲",
+      "track_name": "Jingle Dread",
+      "artist_name": "Baked A La Ska",
+      "spotify_uri": "https://open.spotify.com/track/4wI9XMNkN9TCvcL2Q78Vs2",
+      "style_note": "A playful ska Christmas melody, drawing on Britain's long love affair with Jamaican musical styles."
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "track_name": "Santa Cumbia",
+      "artist_name": "TERCOS",
+      "spotify_uri": "https://open.spotify.com/track/6gq2zrzyazciE1IhwN5SdG",
+      "style_note": "Lively, dancefloor-ready Cumbian Christmas groove from Mexico's TERCOS."
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "track_name": "Tijuana Christmas",
+      "artist_name": "The Border Brass and Singers",
+      "spotify_uri": "https://open.spotify.com/track/5TASFJsc9R7Z55bnYBCQto",
+      "style_note": "A vintage brass-and-singers postcard of a festive Tijuana. More kitsch than authentic regional representation, which is part of its charm."
+    },
+    {
+      "country": "Norway",
+      "code": "no",
+      "flag": "🇳🇴",
+      "track_name": "We Three Vikings",
+      "artist_name": "Phil Rey Gibbons",
+      "spotify_uri": "https://open.spotify.com/track/5uaKTEVpJbVb8lJMza4kyZ",
+      "style_note": "An affectionate, if deeply tongue-in-cheek Norse-themed Christmas detour."
+    },
+    {
+      "country": "Palestine",
+      "code": "ps",
+      "track_name": "Lullaby",
+      "artist_name": "Together for Palestine",
+      "spotify_uri": "https://open.spotify.com/track/388eSoIPSgFUw5dafbZMJI",
+      "style_note": "A collective of UK and Palestinian artists joins together on Lullaby, a tender reimagining of a traditional Palestinian folk song that carries both sorrow and hope."
     },
     {
       "country": "Philippines",
@@ -53,7 +145,7 @@
       "country": "Puerto Rico",
       "code": "pr",
       "flag": "🇵🇷",
-      "track_name": "Feliz Navidad",
+      "track_name": "Feliz Navidad (Merry Christmas)",
       "artist_name": "José Feliciano",
       "spotify_uri": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
       "style_note": "A bilingual Christmas singalong that became an international favourite, built around a simple, generous message of seasonal goodwill."
@@ -62,7 +154,7 @@
       "country": "Spain",
       "code": "es",
       "flag": "🇪🇸",
-      "track_name": "Los Peces En El Río",
+      "track_name": "Los Peces En El Río (The Fish in the River)",
       "artist_name": "Manolo Escobar",
       "spotify_uri": "https://open.spotify.com/track/3rmwgJTqwZx2sJa07RfA1F",
       "style_note": "A much-loved Spanish villancico, with its memorable image of fish in the river celebrating the Virgin Mary."
@@ -71,28 +163,28 @@
       "country": "Spain",
       "code": "es",
       "flag": "🇪🇸",
-      "track_name": "Palillos y panderos",
+      "track_name": "Palillos y panderos (Castanets and Tambourines)",
       "artist_name": "Niña Pastori",
       "spotify_uri": "https://open.spotify.com/track/57ND119bD1fI0pkxH8sH05",
       "style_note": "This lively, triumphant flamenco Christmas song has become a modern Spanish classic."
     },
     {
-      "country": "Venezuela",
-      "code": "ve",
-      "flag": "🇻🇪",
-      "track_name": "El Burrito de Belén",
-      "artist_name": "La Rondallita",
-      "spotify_uri": "https://open.spotify.com/track/3Gh2PSlQRYheHIeeNf4OCr",
-      "style_note": "Meaning Little Donkey of Bethlehem, this song performed by a Venezuelan childrens choir became popular across Latin America."
+      "country": "Sweden",
+      "code": "se",
+      "flag": "🇸🇪",
+      "track_name": "Jag drömmer om en jul hemma",
+      "artist_name": "Måns Zelmerlöw",
+      "spotify_uri": "https://open.spotify.com/track/7hxnLLacdNgf3DN6YbvQnY",
+      "style_note": "An effortlessly cool, crooner-esque Swedish version of I'm Dreaming of a White Christmas."
     },
     {
       "country": "Sweden",
       "code": "se",
       "flag": "🇸🇪",
-      "track_name": "Jul, jul, strålande jul",
-      "artist_name": "Swedish Chamber Choir",
-      "spotify_uri": "https://open.spotify.com/track/4Cy7sd5c3cwEs78T3ehD8k",
-      "style_note": "A much-loved Swedish Christmas hymn, presented as traditional choral music: solemn, atmospheric and gloriously wintry."
+      "track_name": "Juligen (Christmas again)",
+      "artist_name": "JustD",
+      "spotify_uri": "https://open.spotify.com/track/1MMeScdLmniNyO4WMuoIxb",
+      "style_note": "A popular Christmas song parody, JustD make fun of the modern Swedish Christmas traditions. The song is loved precisely because the lyrics describe Christmas celebration in a relatable way."
     },
     {
       "country": "Trinidad and Tobago",
@@ -104,42 +196,6 @@
       "style_note": "A proper calypso Christmas party from Trinidad's rich seasonal repertoire. Festive, witty and rhythmically irresistible."
     },
     {
-      "country": "Jamaica",
-      "code": "jm",
-      "flag": "🇯🇲",
-      "track_name": "Christmas Tree",
-      "artist_name": "King Stitt",
-      "spotify_uri": "https://open.spotify.com/track/589HexNnMiZdpGOKstalBh",
-      "style_note": "A Jamaican reggae detour, with the relaxed rhythmic feel that makes even a Christmas song sound like a warm afternoon."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Jingle Dread",
-      "artist_name": "Baked A La Ska",
-      "spotify_uri": "https://open.spotify.com/track/4wI9XMNkN9TCvcL2Q78Vs2",
-      "style_note": "A playful ska-and-reggae Christmas experiment, drawing on Britain's long love affair with Jamaican musical styles."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Walking in the Air",
-      "artist_name": "Baked A La Ska",
-      "spotify_uri": "https://open.spotify.com/track/0RIiGbGBZzw0VqKSDspTLK",
-      "style_note": "A familiar British seasonal song transformed by a completely different musical language and a lively ska treatment."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Santa Claus Go Straight to the Ghetto",
-      "artist_name": "James Brown",
-      "spotify_uri": "https://open.spotify.com/track/3UgdvE5e7nmHFY6WccxPwC",
-      "style_note": "A superb funk Christmas record with a social conscience: James Brown sends Santa somewhere more meaningful."
-    },
-    {
       "country": "United States",
       "code": "us",
       "flag": "🇺🇸",
@@ -148,194 +204,15 @@
       "spotify_uri": "https://open.spotify.com/track/41onDks2UPbyjer5fMeUWf",
       "style_note": "A landmark hip-hop Christmas track, full of humour, samples and an unmistakable New York identity."
     },
+    
     {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "White Christmas",
-      "artist_name": "The Drifters",
-      "spotify_uri": "https://open.spotify.com/track/72Z28IsvEVLjSWdUKEQgZ0",
-      "style_note": "A familiar standard transformed by doo-wop harmonies and soulful rhythm. A genuinely distinctive cover."
-    },
-    {
-      "country": "United States / United Kingdom",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "God Rest Ye Merry Gentlemen",
-      "artist_name": "Ronnie James Dio, Tony Iommi, Rudy Sarzo & Simon Wright",
-      "spotify_uri": "https://open.spotify.com/track/1l8XMdRoCzuJgSDtHTQexG",
-      "style_note": "A traditional English carol given a heavy-metal makeover, with Dio's voice and Iommi's guitar making it more than a novelty."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Hark the Herald Angels Sing (John Peel Session)",
-      "artist_name": "The Fall",
-      "spotify_uri": "https://open.spotify.com/track/6Zqw0ivegYnlrsaTKQsg6o",
-      "style_note": "A gloriously abrasive post-punk take on a traditional carol. An unlikely but memorable seasonal detour."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "R2-D2 We Wish You a Merry Christmas",
-      "artist_name": "Meco, R2-D2 & Anthony Daniels",
-      "spotify_uri": "https://open.spotify.com/track/7nimAZq7zD6vC6iFzcdwRi",
-      "style_note": "From the wonderfully bizarre Christmas in the Stars: the Star Wars droid gets a festive moment of his own."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "The Christmas Party Sing-Along",
-      "artist_name": "Rowlf",
-      "spotify_uri": "https://open.spotify.com/track/2ZaUhdTjeGZp4NWmOWwhqN",
-      "style_note": "A Muppets family singalong, celebrating the communal, slightly chaotic side of Christmas music."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Rudolph the Red-Nosed Reindeer",
-      "artist_name": "William Shatner & Billy F Gibbons",
-      "spotify_uri": "https://open.spotify.com/track/56EFk0v2y2WCzv7M7gQ3u6",
-      "style_note": "Shatner's theatrical delivery meets the blues-rock guitar of ZZ Top's Billy Gibbons. An inspired and gloriously odd pairing."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Snoopy's Christmas",
-      "artist_name": "The Royal Guardsmen",
-      "spotify_uri": "https://open.spotify.com/track/5UFjc1THXKIRYcMWihvNm0",
-      "style_note": "A 1967 novelty hit continuing Snoopy's imaginary aerial battles with the Red Baron, complete with a Christmas truce."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Must Be Santa",
-      "artist_name": "Bob Dylan",
-      "spotify_uri": "https://open.spotify.com/track/26H5lCAcFqSSZHGi5iFm71",
-      "style_note": "Dylan's wonderfully chaotic, polka-flavoured take on a traditional Christmas party song. A rare glimpse of him having a thoroughly good time."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Wombling Merry Christmas",
-      "artist_name": "The Wombles",
-      "spotify_uri": "https://open.spotify.com/track/1pm58FeVgrSEhGrqawNnXy",
-      "style_note": "British children's television nostalgia, complete with the Wombles' peculiar musical charm."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Winter Wonderland",
-      "artist_name": "The Wurzels",
-      "spotify_uri": "https://open.spotify.com/track/381PTlYkRQ9GaQZWPhYriH",
-      "style_note": "A seasonal standard given the Wurzels' unmistakable West Country comic treatment. A proper novelty selection."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "The Coventry Carol",
-      "artist_name": "Alison Moyet",
-      "spotify_uri": "https://open.spotify.com/track/3WyfmY8WAPDal7sfbO7IMJ",
-      "style_note": "A haunting sixteenth-century English carol, with Alison Moyet's interpretation bringing out its darker, more unsettling qualities."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "The Little Drummer Boy",
-      "artist_name": "Iggy Pop",
-      "spotify_uri": "https://open.spotify.com/track/5pqyfcmpMm2Lz1qXIGse0B",
-      "style_note": "Iggy Pop takes on a familiar carol in an unexpected setting: a wonderfully unlikely seasonal cover."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Christmas in a Chinese Restaurant",
-      "artist_name": "Diamond Rugs",
-      "spotify_uri": "https://open.spotify.com/track/30I1WfICBrnEpyo02Tkgwm",
-      "style_note": "An offbeat indie-rock Christmas scene. A thematic urban Christmas song rather than a representation of Chinese musical traditions."
-    },
-    {
-      "country": "Norway",
-      "code": "no",
-      "flag": "🇳🇴",
-      "track_name": "We Three Vikings",
-      "artist_name": "Phil Rey Gibbons",
-      "spotify_uri": "https://open.spotify.com/track/5uaKTEVpJbVb8lJMza4kyZ",
-      "style_note": "A tongue-in-cheek Norse-themed Christmas detour. Not a traditional Scandinavian carol, but a bit of seasonal mischief."
-    },
-    {
-      "country": "United States / Mexico-themed",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Tijuana Christmas",
-      "artist_name": "The Border Brass and Singers",
-      "spotify_uri": "https://open.spotify.com/track/5TASFJsc9R7Z55bnYBCQto",
-      "style_note": "A vintage brass-and-singers postcard of a festive Tijuana. More kitsch than authentic regional representation, which is part of its charm."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "Christmas Eve Can Kill You",
-      "artist_name": "The Everly Brothers",
-      "spotify_uri": "https://open.spotify.com/track/6siVeocuKKnuynQK4PV7AE",
-      "style_note": "A beautifully melancholy country-rock song about loneliness and hardship at Christmas. A counterweight to all the cheer."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Christmas at the Airport",
-      "artist_name": "Nick Lowe",
-      "spotify_uri": "https://open.spotify.com/track/4jamr688KGiC9BRU26QqBV",
-      "style_note": "A dryly funny seasonal story from one of pop's great craftsmen: a modern Christmas miniature."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "The Night Santa Went Crazy",
-      "artist_name": "\"Weird Al\" Yankovic",
-      "spotify_uri": "https://open.spotify.com/track/6leusOAUcF7GjBp0SzHsml",
-      "style_note": "A darkly comic Christmas story that takes the idea of festive mayhem rather further than most family favourites."
-    },
-    {
-      "country": "United Kingdom",
-      "code": "gb",
-      "flag": "🇬🇧",
-      "track_name": "Christmas Is All Around",
-      "artist_name": "Brad Callow",
-      "spotify_uri": "https://open.spotify.com/track/49FE3lHyo4yboBYHOeGG98",
-      "style_note": "A cover of the Love Actually song, leaning into its deliberately cheesy, feel-good charm."
-    },
-    {
-      "country": "Ireland",
-      "code": "ie",
-      "flag": "🇮🇪",
-      "track_name": "Christmas Lullaby",
-      "artist_name": "Shane MacGowan & The Popes",
-      "spotify_uri": "https://open.spotify.com/track/5K3RoUoasCaHXRAnPLPzaP",
-      "style_note": "A reflective, folk-inflected Christmas moment from Shane MacGowan: rough-edged, intimate and full of feeling."
-    },
-    {
-      "country": "United States",
-      "code": "us",
-      "flag": "🇺🇸",
-      "track_name": "The Christmas Spirit",
-      "artist_name": "Johnny Cash",
-      "spotify_uri": "https://open.spotify.com/track/52xFCPMPgG3TSAgAxVWIxK",
-      "style_note": "A thoughtful country finale from the Man in Black, bringing the journey back to the quieter, more reflective side of Christmas."
+      "country": "Venezuela",
+      "code": "ve",
+      "flag": "🇻🇪",
+      "track_name": "El Burrito de Belén (The Little Donkey of Bethlehem)",
+      "artist_name": "La Rondallita",
+      "spotify_uri": "https://open.spotify.com/track/3Gh2PSlQRYheHIeeNf4OCr",
+      "style_note": "Meaning Little Donkey of Bethlehem, this song performed by a Venezuelan childrens choir became popular across Latin America."
     }
   ]
 }
