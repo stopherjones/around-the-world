@@ -1,7 +1,352 @@
 {
-  "title": "Highlights",
-  "subtitle": "My highlights from the books and music collection, collected in one Spotify playlist.",
-  "spotify_url": "https://open.spotify.com/playlist/5FiWvn8J58Lyy3VFId3Heu",
-  "theme": "collection",
-  "tracks": []
+  "title": "Around the World: Highlights",
+  "subtitle": "A globe-spanning selection of 43 musical highlights: traditional sounds, boundary-crossing collaborations, cult discoveries and unexpected pop moments.",
+  "spotify_url": "https://open.spotify.com/playlist/3HYZ6VN6kBc2FQmhSLFZWq",
+  "theme": "world",
+  "tracks": [
+    {
+      "country": "Afghanistan",
+      "code": "af",
+      "track_name": "Rag Shivaranjani",
+      "artist_name": "Ustad Rahim Khushnawaz",
+      "spotify_uri": "https://open.spotify.com/track/6MzggDc8jiPVeixQCoyJIt",
+      "style_note": "A meditative performance centred on the Afghan rubab, played by virtuoso Ustad Rahim Khushnawaz. The songbirds add a delicate counterpoint to the instrument’s resonant, plucked strings."
+    },
+    {
+      "country": "Algeria",
+      "code": "dz",
+      "track_name": "Écoute-moi camarade",
+      "artist_name": "Mazouni",
+      "spotify_uri": "https://open.spotify.com/track/4kckMTfGW38On1wcgSP11A",
+      "style_note": "A lively slice of Algerian raï from Mazouni, whose relaxed, conversational delivery and blend of North African melody with French pop sensibility made him a distinctive voice of the 1970s."
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "code": "ag",
+      "track_name": "Nobody Go Run Me",
+      "artist_name": "King Short Shirt",
+      "spotify_uri": "https://open.spotify.com/track/7iasGRMH72KtZ4DMfYfFMZ",
+      "style_note": "King Short Shirt is a leading voice of Antiguan calypso. This lively track carries the wit, rhythmic bounce and social commentary associated with the tradition."
+    },
+    {
+      "country": "Argentina",
+      "code": "ar",
+      "track_name": "Época",
+      "artist_name": "Gotan Project",
+      "spotify_uri": "https://open.spotify.com/track/786hvlF3Hi3hdNAXHdIo8Q",
+      "style_note": "Gotan Project helped bring tango into the electronic age, layering its melancholy pulse with downtempo beats and cinematic atmosphere. Cool, sensual and unmistakably Buenos Aires."
+    },
+    {
+      "country": "Austria",
+      "code": "at",
+      "track_name": "All Night",
+      "artist_name": "Parov Stelar",
+      "spotify_uri": "https://open.spotify.com/track/5gyUpYjYZTcRMUbJjkca45",
+      "style_note": "Parov Stelar’s signature electro-swing blends vintage jazz samples and brass with modern breakbeats, turning a retro sound into an exuberant dancefloor track."
+    },
+    {
+      "country": "Belgium",
+      "code": "be",
+      "track_name": "Alors on danse - Radio Edit",
+      "artist_name": "Stromae",
+      "spotify_uri": "https://open.spotify.com/track/2GYHyAoLWpkxLVa4oYTVko",
+      "style_note": "Stromae turns everyday frustration into an irresistible dancefloor release: a sharply observed, bittersweet electropop hit built around a wonderfully insistent beat."
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "code": "ba",
+      "track_name": "USA",
+      "artist_name": "Dubioza kolektiv",
+      "spotify_uri": "https://open.spotify.com/track/3AjZd2FYElRKklkiXIKTx6",
+      "style_note": "Dubioza kolektiv bring their trademark Balkan ska energy to a song whose title, “USA”, hints at the band’s irreverent take on migration, identity and the American Dream."
+    },
+    {
+      "country": "Brazil",
+      "code": "br",
+      "track_name": "Vai malandra (feat. Tropkillaz & DJ Yuri Martins)",
+      "artist_name": "Anitta;ZAAC;Maejor;Tropkillaz;DJ Yuri Martins",
+      "spotify_uri": "https://open.spotify.com/track/6u0EAxf1OJTLS7CvInuNd7",
+      "style_note": "Anitta’s baile funk hit brings the sound of Rio’s favela parties to global pop: punchy percussion, swaggering vocals and an unapologetically infectious groove."
+    },
+    {
+      "country": "Bulgaria",
+      "code": "bg",
+      "track_name": "Gedima",
+      "artist_name": "Jantra",
+      "spotify_uri": "https://open.spotify.com/track/7adrBRvnScTjGRMlejhTEw",
+      "style_note": "Jantra’s “Gedima” offers a further glimpse of the region’s folk traditions, bringing an earthy, dance-minded energy to this collection."
+    },
+    {
+      "country": "Bulgaria / Tuva",
+      "code": "bg",
+      "track_name": "Legend",
+      "artist_name": "Bulgarian Voices Angelite;Huun-Huur-Tu",
+      "spotify_uri": "https://open.spotify.com/track/7hAK6BNmKkuH4TukUoGgFY",
+      "style_note": "Bulgarian vocal harmonies meet the overtone-rich throat singing of Tuva. This extraordinary cross-cultural collaboration creates a haunting, almost otherworldly folk sound."
+    },
+    {
+      "country": "Canada",
+      "code": "ca",
+      "track_name": "Sherpa",
+      "artist_name": "Angine de Poitrine",
+      "spotify_uri": "https://open.spotify.com/track/55mW03rqsI9s3xUnuruF7G",
+      "style_note": "Angine de Poitrine’s microtonal guitars, looping rhythms and explosive instrumental interplay make for a thrillingly unconventional burst of Canadian math rock."
+    },
+    {
+      "country": "Colombia",
+      "code": "co",
+      "track_name": "Un Pelito y un Tamal",
+      "artist_name": "Penyair;dj spizike",
+      "spotify_uri": "https://open.spotify.com/track/1VBss5t7b8CX4xZqSc5VN8",
+      "style_note": "A playful collision of Colombian rap and sample culture, pairing contemporary bars with a vintage-sounding Spanish-language hook and a distinctly internet-age sense of fun."
+    },
+    {
+      "country": "Cuba",
+      "code": "cu",
+      "track_name": "Chan Chan",
+      "artist_name": "Buena Vista Social Club",
+      "spotify_uri": "https://open.spotify.com/track/3bxZhauuIU4ubctdRZwPYW",
+      "style_note": "The Buena Vista Social Club’s warm, unhurried performance captures the timeless sound of Cuban son, with interlocking guitars, gentle percussion and an irresistible sense of ease."
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "code": "cd",
+      "track_name": "Paradiso",
+      "artist_name": "Konono N°1",
+      "spotify_uri": "https://open.spotify.com/track/5FF4SpIWmPxMOvEuyYacv0",
+      "style_note": "Konono N°1 turn amplified likembé thumb pianos, homemade microphones and driving percussion into a hypnotic, raw-edged dance music unlike anything else."
+    },
+    {
+      "country": "Egypt",
+      "code": "eg",
+      "track_name": "Pearls for Orphans",
+      "artist_name": "Le Cri du Caire;Abdullah Miniawy;Erik Truffaz;Peter Corser",
+      "spotify_uri": "https://open.spotify.com/track/5wD2DHmPiEg6Pem7EcJvqm",
+      "style_note": "Le Cri du Caire bring Arabic poetry into dialogue with adventurous jazz, with Abdullah Miniawy’s searching vocal delivery set against trumpet, cello and saxophone."
+    },
+    {
+      "country": "France",
+      "code": "fr",
+      "track_name": "Aline",
+      "artist_name": "Jarvis Cocker",
+      "spotify_uri": "https://open.spotify.com/track/4spUOLlrBfFT9DBL6Yojbg",
+      "style_note": "Jarvis Cocker gives Christophe’s French chanson classic a louche, elegant reading on his album of French pop reinterpretations. A lovely detour into the world of 1960s variété."
+    },
+    {
+      "country": "Germany",
+      "code": "de",
+      "track_name": "Das Model",
+      "artist_name": "Kraftwerk",
+      "spotify_uri": "https://open.spotify.com/track/3VwLD5o1r0YBLkjUfgSEYg",
+      "style_note": "Kraftwerk’s cool, minimal synth-pop turns the subject of a fashion model into a sleek piece of electronic pop art: precise, playful and hugely influential."
+    },
+    {
+      "country": "Greece",
+      "code": "gr",
+      "track_name": "Ανάθεμα Τον Αίτιο Lovesong from Lesvos",
+      "artist_name": "Lyre 'n' Rhapsody",
+      "spotify_uri": "https://open.spotify.com/track/0LC254u7w8RaBmLgR1ntWi",
+      "style_note": "A contemporary reading of a traditional Greek song from Lesvos, with the ensemble’s acoustic textures bringing out its plaintive, Mediterranean character."
+    },
+    {
+      "country": "Iceland",
+      "code": "is",
+      "track_name": "Birthday",
+      "artist_name": "The Sugarcubes",
+      "spotify_uri": "https://open.spotify.com/track/6TEvObbUgl3AEfxrHyJZUh",
+      "style_note": "The Sugarcubes’ off-kilter alternative pop is playful, angular and unmistakably Icelandic, with the eccentric energy that helped introduce the band to an international audience."
+    },
+    {
+      "country": "India / United Kingdom",
+      "code": "in",
+      "track_name": "Mundian to Bach Ke",
+      "artist_name": "Panjabi MC",
+      "spotify_uri": "https://open.spotify.com/track/3ckCk1ObazzQWCirPoI4qU",
+      "style_note": "Panjabi MC’s bhangra-meets-hip-hop crossover became a global club staple, driven by a thunderous Punjabi rhythm and an instantly recognisable hook."
+    },
+    {
+      "country": "Ireland",
+      "code": "ie",
+      "track_name": "I Have a Love",
+      "artist_name": "For Those I Love",
+      "spotify_uri": "https://open.spotify.com/track/3qWT8Pn74cYf0dr2Gi7ZRE",
+      "style_note": "For Those I Love’s spoken-word intensity and widescreen electronic production make this a deeply personal piece of modern Dublin music, carrying grief, friendship and community in equal measure."
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "track_name": "(To Be) Young Gifted and Black",
+      "artist_name": "Bob & Marcia",
+      "spotify_uri": "https://open.spotify.com/track/7GH08yfGT4cZx9HTSoPW8q",
+      "style_note": "Bob and Marcia bring a soulful Jamaican take to a song of dignity and self-belief, riding a buoyant reggae groove with glorious vocal interplay."
+    },
+    {
+      "country": "Jamaica",
+      "code": "jm",
+      "track_name": "King Tubby Meets Rockers Uptown",
+      "artist_name": "King Tubby;Augustus Pablo",
+      "spotify_uri": "https://open.spotify.com/track/38gBmRO7BNAgPz35WFgZkl",
+      "style_note": "King Tubby and Augustus Pablo create a landmark of dub: a spacious, bass-heavy reworking where echo, melodica and studio effects become instruments in their own right."
+    },
+    {
+      "country": "Japan",
+      "code": "jp",
+      "track_name": "Otoko-koko-ni ariki",
+      "artist_name": "Masaya Takashino;Wadaiko Matsuriza",
+      "spotify_uri": "https://open.spotify.com/track/6ZI9Pyo4zbIkNkJdysZOhw",
+      "style_note": "A thunderous taiko performance: deep, resonant drums and tightly coordinated rhythms turn this traditional Japanese ensemble music into a visceral, physical experience."
+    },
+    {
+      "country": "Lebanon",
+      "code": "lb",
+      "track_name": "Seta, Seta",
+      "artist_name": "Ara Kekedjian",
+      "spotify_uri": "https://open.spotify.com/track/2yysm9eQFwu2SGQpNOseZQ",
+      "style_note": "A groove-led instrumental from Bourj Hammoud Groove, drawing on the musical melting pot of Beirut’s Armenian-Lebanese neighbourhood and the crate-digger spirit of the Habibi Funk series."
+    },
+    {
+      "country": "Lebanon",
+      "code": "lb",
+      "track_name": "Yay Yay Ya Nassini",
+      "artist_name": "Georgette Sayegh",
+      "spotify_uri": "https://open.spotify.com/track/7COnJ7dYdPoxvgJMmAh9OI",
+      "style_note": "Georgette Sayegh’s vintage Arabic pop is full of melodic charm and period atmosphere, a glimpse into the rich popular music culture of the eastern Mediterranean."
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "track_name": "Los Luchadores",
+      "artist_name": "La Sonora Santanera",
+      "spotify_uri": "https://open.spotify.com/track/0HBiHi1FZBpI8QOqiS0oBm",
+      "style_note": "A joyous cumbia celebration of lucha libre, Mexico’s flamboyant professional wrestling tradition. Bright brass, an infectious rhythm and a generous dose of theatrical fun."
+    },
+    {
+      "country": "Nigeria",
+      "code": "ng",
+      "track_name": "Jin-Go-Lo-Ba (Jin-Go-Low-Bah)",
+      "artist_name": "Babatunde Olatunji",
+      "spotify_uri": "https://open.spotify.com/track/1TPjiTZKkLLcrmpONrLYjY",
+      "style_note": "Babatunde Olatunji’s exuberant percussion-led classic helped introduce the rhythms of West Africa to international audiences, its call-and-response energy still sounding irresistible."
+    },
+    {
+      "country": "Norway",
+      "code": "no",
+      "track_name": "Helvegen",
+      "artist_name": "Wardruna",
+      "spotify_uri": "https://open.spotify.com/track/0OXEH9T6QSQCrmnjdtpf4P",
+      "style_note": "Wardruna draw on ancient Nordic instruments and poetic language for a stark, ritual-like piece of dark folk, evoking the fragile relationship between people and the natural world."
+    },
+    {
+      "country": "Poland",
+      "code": "pl",
+      "track_name": "Symphony No. 3, Op. 36: II. Lento e Largo - Tranquillissimo",
+      "artist_name": "Henryk Górecki;Dawn Upshaw;London Sinfonietta;David Zinman",
+      "spotify_uri": "https://open.spotify.com/track/4iCn374fZg5UbGD1xFNo1m",
+      "style_note": "The second movement of Górecki’s Symphony No. 3 is an intensely moving meditation, performed here with Dawn Upshaw and the London Sinfonietta. A moment of stillness amid the global noise."
+    },
+    {
+      "country": "Portugal",
+      "code": "pt",
+      "track_name": "Estranha Forma de Vida",
+      "artist_name": "Amália Rodrigues",
+      "spotify_uri": "https://open.spotify.com/track/6I5kpK1JoDD6FlmXsUH4WK",
+      "style_note": "Amália Rodrigues, the defining voice of fado, delivers a song steeped in saudade: longing, melancholy and the emotional pull of the sea."
+    },
+    {
+      "country": "Senegal",
+      "code": "sn",
+      "track_name": "Mane Khouma Khol Thi Yao",
+      "artist_name": "Etoile De Dakar;Youssou N'Dour;El Hadji Faye",
+      "spotify_uri": "https://open.spotify.com/track/36s8KYzCHbLUkyzXPeY03G",
+      "style_note": "A late-1970s mbalax gem featuring a young Youssou N’Dour, whose supple Wolof vocals ride a richly layered, propulsive Senegalese rhythm."
+    },
+    {
+      "country": "Spain",
+      "code": "es",
+      "track_name": "Berghain",
+      "artist_name": "ROSALÍA;Björk;Yves Tumor",
+      "spotify_uri": "https://open.spotify.com/track/2T8yuUKl1nhmtaIocqWo4i",
+      "style_note": "ROSALÍA, Björk and Yves Tumor meet on a bold, operatic piece that pushes Spanish pop into experimental territory, balancing grandeur with a thrillingly strange edge."
+    },
+    {
+      "country": "Syria",
+      "code": "sy",
+      "track_name": "Warni Warni",
+      "artist_name": "Omar Souleyman",
+      "spotify_uri": "https://open.spotify.com/track/3cAeVEM3e2qv2V4lVhMpdR",
+      "style_note": "Omar Souleyman’s wedding-party dabke is propelled by rapid-fire synth lines and relentless percussion: joyous, ecstatic music built to keep a dancefloor moving."
+    },
+    {
+      "country": "The Gambia",
+      "code": "gm",
+      "track_name": "Gambia",
+      "artist_name": "Sona Jobarteh",
+      "spotify_uri": "https://open.spotify.com/track/62CiJa3DgDNOdUswout4CW",
+      "style_note": "Kora virtuoso Sona Jobarteh brings a contemporary voice to a centuries-old West African musical tradition, balancing intricate harp-like playing with a warm, accessible melody."
+    },
+    {
+      "country": "Tunisia",
+      "code": "tn",
+      "track_name": "Something in the Way",
+      "artist_name": "EMEL",
+      "spotify_uri": "https://open.spotify.com/track/35hQ58kBiauhXVy0hjcJlA",
+      "style_note": "EMEL’s haunting voice and stripped-back production give this song an intimate intensity, connecting Tunisian alternative music with a wider, border-crossing sound."
+    },
+    {
+      "country": "Ukraine",
+      "code": "ua",
+      "track_name": "Зола-Земля",
+      "artist_name": "Morwan",
+      "spotify_uri": "https://open.spotify.com/track/3THuHcthKzzpDIJQUh5XFu",
+      "style_note": "Morwan’s experimental electronic sound folds Eastern European folk colour into a shadowy, contemporary production, creating something both ancient-feeling and futuristic."
+    },
+    {
+      "country": "Unconfirmed",
+      "code": "xx",
+      "track_name": "Shobo",
+      "artist_name": "Csso",
+      "spotify_uri": "https://open.spotify.com/track/7KZMJvWd2jNxyWA13tMFj3",
+      "style_note": "A left-field electronic selection from Csso. The CSV provides the track and artist details but no country or further background, so this entry is left deliberately open to avoid guessing."
+    },
+    {
+      "country": "United Kingdom / Sri Lanka",
+      "code": "gb",
+      "track_name": "Fire, Fire",
+      "artist_name": "M.I.A.",
+      "spotify_uri": "https://open.spotify.com/track/7ac1wWnXVWv2zKDYjslEOI",
+      "style_note": "M.I.A. channels her restless, genre-hopping style into a track that draws on global club sounds and her own diasporic perspective."
+    },
+    {
+      "country": "United States / Canada",
+      "code": "us",
+      "track_name": "Electric Pow Wow Drum",
+      "artist_name": "The Halluci Nation",
+      "spotify_uri": "https://open.spotify.com/track/5e8v4ibmsMHxHLALe5KaiZ",
+      "style_note": "The Halluci Nation fuse Indigenous powwow vocals and drumming with heavyweight electronic production, making a powerful, contemporary statement through rhythm."
+    },
+    {
+      "country": "Various",
+      "code": "xx",
+      "track_name": "Surrealismus - Original Mix",
+      "artist_name": "Necropsycho;Sator Arepo;Chromatec",
+      "spotify_uri": "https://open.spotify.com/track/2n5zzpSfqIfGXHHJpjVDuC",
+      "style_note": "A dark, psychedelic electronic cut built around an extended club groove. The CSV identifies the recording and artists but does not establish a country connection."
+    },
+    {
+      "country": "Vietnam",
+      "code": "vn",
+      "track_name": "3 Gnossiennes: Gnossiennes No. 3",
+      "artist_name": "Van-Anh Vo",
+      "spotify_uri": "https://open.spotify.com/track/7y36yJ54KJRBpA9Ym59ghv",
+      "style_note": "Vietnamese-American musician Van-Anh Vo reimagines Erik Satie’s spare piano composition through the timbre and expressive possibilities of Vietnamese instruments."
+    },
+    {
+      "country": "Wales",
+      "code": "gb-wls",
+      "track_name": "Lliwiau",
+      "artist_name": "9Bach",
+      "spotify_uri": "https://open.spotify.com/track/0LmDWyuIVleampgb3ROnfr",
+      "style_note": "9Bach blend Welsh-language folk with atmospheric, contemporary arrangements. “Lliwiau” is an evocative reminder of the distinctive musical culture of Wales."
+    }
+  ]
 }
