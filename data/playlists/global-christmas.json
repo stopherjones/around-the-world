@@ -7,11 +7,26 @@
     {
       "country": "Australia",
       "code": "au",
-      "flag": "🇦🇺",
       "track_name": "White Wine in the Sun",
       "artist_name": "Tim Minchin",
       "spotify_uri": "https://open.spotify.com/track/7bt3TLDjML5nTTpxVySIiV",
       "style_note": "A modern Australian Christmas classic: summer heat, family, memory and a quietly moving alternative to snow-covered nostalgia."
+    },
+    {
+      "country": "Austria",
+      "code": "at",
+      "track_name": "Stille Nacht",
+      "artist_name": "Vienna Boys' Choir",
+      "spotify_uri": "https://open.spotify.com/track/7bt3TLDjML5nTTpxVySIiV",
+      "style_note": "Originally composed in 1818 by Franz Xaver Gruber with lyrics by Joseph Mohr in Oberndorf, Austria, “Silent Night” holds the distinction of being the world’s most recorded Christmas song."
+    },
+    {
+      "country": "Canada",
+      "code": "ca",
+      "track_name": "Christmas Time",
+      "artist_name": "Bryan Adams",
+      "spotify_uri": "https://open.spotify.com/track/7LoFMtL7hxP9tr5HYyyUrJ",
+      "style_note": "A Canadian holiday staple, with rock-influenced production and heartfelt lyrics about coming home for the holidays ."
     },
     {
       "country": "Colombia",
@@ -38,13 +53,20 @@
       "style_note": "The greatest-selling French Christmas standard, recorded in 1946: a tender child's-eye view of Christmas Eve."
     },
     {
+      "country": "Germany",
+      "code": "de",
+      "track_name": "O Tannenbaum (Oh, Christmas Tree)",
+      "artist_name": "Berlin Philharmonic Orchestra",
+      "spotify_uri": "https://open.spotify.com/track/5FHMtswRpmTObVb9wnZWga",
+      "style_note": "A stirring, orchestral version of one of Germany's best loved Christmas Carols."
+    },
+    {
       "country": "Hawaii",
       "code": "../images/hawaii.png",
-      "flag": "../images/hawaii.png",
       "track_name": "Mele Kalikimaka (Merry Christmas)",
-      "artist_name": "Bing Crosby & The Andrews Sisters",
-      "spotify_uri": "https://open.spotify.com/track/1bjDn2g6VX62OB1Igw5cNo",
-      "style_note": "The definitive Hawaiian-themed Christmas song, written in 1949. It uses a Hawaiian rendering of the English greeting to create a distinctly Polynesian island feel."
+      "artist_name": "Bing Crosby & Iam Tongi",
+      "spotify_uri": "https://open.spotify.com/track/0QRsO1uUDjrKr93VlDE10B",
+      "style_note": "The definitive Hawaiian-themed Christmas song, originally recorded by Bing Crosby in 1949, but joined in this version by Hawaiian-born American Idol winner Ima Tongi. It uses a Hawaiian rendering of the English greeting to create a distinctly Polynesian island feel."
     },
     {
       "country": "Iceland",
@@ -65,11 +87,18 @@
     {
       "country": "Ireland",
       "code": "ie",
-      "flag": "🇮🇪",
       "track_name": "Christmas Lullaby",
       "artist_name": "Shane MacGowan & The Popes",
       "spotify_uri": "https://open.spotify.com/track/5K3RoUoasCaHXRAnPLPzaP",
       "style_note": "A reflective, folk-inflected Christmas moment from Shane MacGowan: rough-edged, passionate and bittersweet. Mostly bitter."
+    },
+    {
+      "country": "Italy",
+      "code": "it",
+      "track_name": "Tu Scendi dalle Stelle (From Starry Skies Thou Comest)",
+      "artist_name": "Luciano Pavarotti",
+      "spotify_uri": "https://open.spotify.com/track/5K3RoUoasCaHXRAnPLPzaP",
+      "style_note": "A stirring, operatic performance of one of Italy's best loved Christmas Carols."
     },
     {
       "country": "Jamaica",
@@ -197,7 +226,14 @@
     {
       "country": "United States",
       "code": "us",
-      "flag": "🇺🇸",
+      "track_name": "White Christmas",
+      "artist_name": "Bing Crosby",
+      "spotify_uri": "https://open.spotify.com/track/41onDks2UPbyjer5fMeUWf",
+      "style_note": "The definitive sound of the American Christmas, and widely held to be the best selling Christmas song of all time."
+    },
+    {
+      "country": "United States",
+      "code": "us",
       "track_name": "Christmas in Hollis",
       "artist_name": "Run-D.M.C.",
       "spotify_uri": "https://open.spotify.com/track/41onDks2UPbyjer5fMeUWf",
