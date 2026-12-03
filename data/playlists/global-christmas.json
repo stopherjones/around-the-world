@@ -29,6 +29,14 @@
       "style_note": "A Canadian holiday staple, with rock-influenced production and heartfelt lyrics about coming home for the holidays ."
     },
     {
+      "country": "Chile",
+      "code": "ch",
+      "track_name": "Arrurrú",
+      "artist_name": "Los de Santiago",
+      "spotify_uri": "https://open.spotify.com/track/7LoFMtL7hxP9tr5HYyyUrJ",
+      "style_note": "A favourite Chilean 'villancico' (Christmas carol or song). Arrurrú is an onomatopoeic word mimicking the gentle cooing sound used to soothe a baby to sleep, much like 'hush-a-bye' English."
+    },
+    {
       "country": "Colombia",
       "code": "co",
       "track_name": "Lloro Sonriendo en Navidad (I cry while smiling at Christmas)",
