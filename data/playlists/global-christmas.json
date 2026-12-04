@@ -111,7 +111,6 @@
     {
       "country": "Jamaica",
       "code": "jm",
-      "flag": "🇯🇲",
       "track_name": "Mary's Boy Child",
       "artist_name": "Harry Belafonte",
       "spotify_uri": "https://open.spotify.com/track/6UaWS7qkml4e420gFC59sw",
@@ -120,7 +119,6 @@
     {
       "country": "Jamaica",
       "code": "jm",
-      "flag": "🇯🇲",
       "track_name": "Wish You a Merry Christmas",
       "artist_name": "Jacob Miller",
       "spotify_uri": "https://open.spotify.com/track/1rrw3D4IBr9ZzHXF3QmCDn",
@@ -129,7 +127,6 @@
     {
       "country": "Jamaica",
       "code": "jm",
-      "flag": "🇯🇲",
       "track_name": "Jingle Dread",
       "artist_name": "Baked A La Ska",
       "spotify_uri": "https://open.spotify.com/track/4wI9XMNkN9TCvcL2Q78Vs2",
@@ -154,7 +151,6 @@
     {
       "country": "Norway",
       "code": "no",
-      "flag": "🇳🇴",
       "track_name": "We Three Vikings",
       "artist_name": "Phil Rey Gibbons",
       "spotify_uri": "https://open.spotify.com/track/5uaKTEVpJbVb8lJMza4kyZ",
@@ -171,16 +167,22 @@
     {
       "country": "Philippines",
       "code": "ph",
-      "flag": "🇵🇭",
       "track_name": "Christmas in Our Hearts",
       "artist_name": "Jose Mari Chan",
       "spotify_uri": "https://open.spotify.com/track/6fu6uFC8eSFWnEcZnkIUdJ",
       "style_note": "A Filipino seasonal institution. Its warm, sentimental pop sound accompanies a Christmas season that starts and continues through the 'ber months, September, October, November and December."
     },
     {
+      "country": "Philippines",
+      "code": "ph",
+      "track_name": "Tuloy Na Tuloy Pa Rin ang Pasko (Christmas Is Still Definitely Going Ahead)",
+      "artist_name": "APO Hiking Society",
+      "spotify_uri": "https://open.spotify.com/track/5nxL1ZS8Uohkj3ZAdZAW4z",
+      "style_note": "A much-loved Filipino song about even when money is tight, plans go awry, or life feels complicated, the spirit and warmth of Christmas remain intact."
+    },
+    {
       "country": "Puerto Rico",
       "code": "pr",
-      "flag": "🇵🇷",
       "track_name": "Feliz Navidad (Merry Christmas)",
       "artist_name": "José Feliciano",
       "spotify_uri": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
@@ -189,7 +191,6 @@
     {
       "country": "Spain",
       "code": "es",
-      "flag": "🇪🇸",
       "track_name": "Los Peces En El Río (The Fish in the River)",
       "artist_name": "Manolo Escobar",
       "spotify_uri": "https://open.spotify.com/track/3rmwgJTqwZx2sJa07RfA1F",
@@ -198,7 +199,6 @@
     {
       "country": "Spain",
       "code": "es",
-      "flag": "🇪🇸",
       "track_name": "Palillos y panderos (Castanets and Tambourines)",
       "artist_name": "Niña Pastori",
       "spotify_uri": "https://open.spotify.com/track/57ND119bD1fI0pkxH8sH05",
@@ -207,7 +207,6 @@
     {
       "country": "Sweden",
       "code": "se",
-      "flag": "🇸🇪",
       "track_name": "Jag drömmer om en jul hemma",
       "artist_name": "Måns Zelmerlöw",
       "spotify_uri": "https://open.spotify.com/track/7hxnLLacdNgf3DN6YbvQnY",
@@ -216,7 +215,6 @@
     {
       "country": "Sweden",
       "code": "se",
-      "flag": "🇸🇪",
       "track_name": "Juligen (Christmas again)",
       "artist_name": "JustD",
       "spotify_uri": "https://open.spotify.com/track/1MMeScdLmniNyO4WMuoIxb",
@@ -225,7 +223,6 @@
     {
       "country": "Trinidad and Tobago",
       "code": "tt",
-      "flag": "🇹🇹",
       "track_name": "Bring De Scotch for Christmas",
       "artist_name": "Lord Kitchener",
       "spotify_uri": "https://open.spotify.com/track/6PkCgo04ixcVBDzrx0qm1c",
@@ -251,7 +248,6 @@
     {
       "country": "Venezuela",
       "code": "ve",
-      "flag": "🇻🇪",
       "track_name": "El Burrito de Belén (The Little Donkey of Bethlehem)",
       "artist_name": "La Rondallita",
       "spotify_uri": "https://open.spotify.com/track/3Gh2PSlQRYheHIeeNf4OCr",
