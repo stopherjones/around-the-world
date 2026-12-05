@@ -37,6 +37,14 @@
       "style_note": "A favourite Chilean 'villancico' (Christmas carol or song). Arrurrú is an onomatopoeic word mimicking the gentle cooing sound used to soothe a baby to sleep, much like 'hush-a-bye' English."
     },
     {
+      "country": "Dominican Republic",
+      "code": "do",
+      "track_name": "Esta Navidad (This Christmas)",
+      "artist_name": "Johnny Ventura y su Combo",
+      "spotify_uri": "https://open.spotify.com/track/6Gau5rKadNtM3eQPN4Nyku",
+      "style_note": "A lively Dominican merengue Christmas celebration, focusing on dancing, drinking rum, and enjoying midnight sancocho with loved ones until sunrise."
+    },
+    {
       "country": "Colombia",
       "code": "co",
       "track_name": "Lloro Sonriendo en Navidad (I cry while smiling at Christmas)",
@@ -67,6 +75,14 @@
       "artist_name": "Berlin Philharmonic Orchestra",
       "spotify_uri": "https://open.spotify.com/track/5FHMtswRpmTObVb9wnZWga",
       "style_note": "A stirring, orchestral version of one of Germany's best loved Christmas Carols."
+    },
+    {
+      "country": "Guatemala",
+      "code": "gt",
+      "track_name": "Navidad Sin Ti (Christmas without you)",
+      "artist_name": "Los Bukis",
+      "spotify_uri": "https://open.spotify.com/track/0BgKO3jvcTWhJ8Y8egyAn1",
+      "style_note": "Navidad Sin Ti (by Mexican band Los Bukis) is overwhelmingly popular across Central America, Mexico, and Hispanic communities in the United States, and is the most streamed Christmas song in Guatemala."
     },
     {
       "country": "Hawaii",
@@ -154,7 +170,15 @@
       "track_name": "We Three Vikings",
       "artist_name": "Phil Rey Gibbons",
       "spotify_uri": "https://open.spotify.com/track/5uaKTEVpJbVb8lJMza4kyZ",
-      "style_note": "An affectionate, if deeply tongue-in-cheek Norse-themed Christmas detour."
+      "style_note": "An affectionate, if deeply tongue-in-cheek, Norse-themed Christmas detour."
+    },
+    {
+      "country": "Norway",
+      "code": "no",
+      "track_name": "Snowman",
+      "artist_name": "Sia",
+      "spotify_uri": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+      "style_note": "Originally debuting on the Norwegian charts in late 2017, the track returns every holiday season, frequently topping Norway's Christmas Spotify charts."
     },
     {
       "country": "Palestine",
@@ -227,6 +251,14 @@
       "artist_name": "Lord Kitchener",
       "spotify_uri": "https://open.spotify.com/track/6PkCgo04ixcVBDzrx0qm1c",
       "style_note": "A proper calypso Christmas party from Trinidad's rich seasonal repertoire. Festive, witty and rhythmically irresistible."
+    },
+    {
+      "country": "United Kingdom",
+      "code": "uk",
+      "track_name": "Last Christmas",
+      "artist_name": "Wham!",
+      "spotify_uri": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "style_note": "The definitive sound of the British Christmas, and widely streamed around the world."
     },
     {
       "country": "United States",
