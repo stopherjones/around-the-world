@@ -17,7 +17,7 @@
       "code": "at",
       "track_name": "Stille Nacht",
       "artist_name": "Vienna Boys' Choir",
-      "spotify_uri": "https://open.spotify.com/track/7bt3TLDjML5nTTpxVySIiV",
+      "spotify_uri": "https://open.spotify.com/track/1ptP6bB0n769pv30srhMCv",
       "style_note": "Originally composed in 1818 by Franz Xaver Gruber with lyrics by Joseph Mohr in Oberndorf, Austria, “Silent Night” holds the distinction of being the world’s most recorded Christmas song."
     },
     {
@@ -33,8 +33,16 @@
       "code": "ch",
       "track_name": "Arrurrú",
       "artist_name": "Los de Santiago",
-      "spotify_uri": "https://open.spotify.com/track/7LoFMtL7hxP9tr5HYyyUrJ",
+      "spotify_uri": "https://open.spotify.com/track/0v4qNhR5m9isKYVrIzZABl",
       "style_note": "A favourite Chilean 'villancico' (Christmas carol or song). Arrurrú is an onomatopoeic word mimicking the gentle cooing sound used to soothe a baby to sleep, much like 'hush-a-bye' English."
+    },
+    {
+      "country": "Cuba",
+      "code": "cu",
+      "track_name": "Havana Santa",
+      "artist_name": "Mike Farris",
+      "spotify_uri": "https://open.spotify.com/track/7LoFMtL7hxP9tr5HYyyUrJ",
+      "style_note": "A foot-tapping, bluesy, Latin-infused Christmas song blending Southern soul with Cuban salsa rhythms."
     },
     {
       "country": "Dominican Republic",
@@ -73,7 +81,7 @@
       "code": "de",
       "track_name": "O Tannenbaum (Oh, Christmas Tree)",
       "artist_name": "Berlin Philharmonic Orchestra",
-      "spotify_uri": "https://open.spotify.com/track/5FHMtswRpmTObVb9wnZWga",
+      "spotify_uri": "https://open.spotify.com/track/4lYobJVday5YcMBmlqh4xJ",
       "style_note": "A stirring, orchestral version of one of Germany's best loved Christmas Carols."
     },
     {
@@ -121,16 +129,8 @@
       "code": "it",
       "track_name": "Tu Scendi dalle Stelle (From Starry Skies Thou Comest)",
       "artist_name": "Luciano Pavarotti",
-      "spotify_uri": "https://open.spotify.com/track/5K3RoUoasCaHXRAnPLPzaP",
+      "spotify_uri": "https://open.spotify.com/track/5o1d578plXWpHdL9tXdBEn",
       "style_note": "A stirring, operatic performance of one of Italy's best loved Christmas Carols."
-    },
-    {
-      "country": "Jamaica",
-      "code": "jm",
-      "track_name": "Mary's Boy Child",
-      "artist_name": "Harry Belafonte",
-      "spotify_uri": "https://open.spotify.com/track/6UaWS7qkml4e420gFC59sw",
-      "style_note": "The classic Caribbean Christmas song from the King of Calypso. Although often sung as a hymn, the song was originally written with a calypso rhythm."
     },
     {
       "country": "Jamaica",
@@ -163,6 +163,14 @@
       "artist_name": "The Border Brass and Singers",
       "spotify_uri": "https://open.spotify.com/track/5TASFJsc9R7Z55bnYBCQto",
       "style_note": "A vintage brass-and-singers postcard of a festive Tijuana. More kitsch than authentic regional representation, which is part of its charm."
+    },
+    {
+      "country": "Nigeria",
+      "code": "ng",
+      "track_name": "Amodekunrin Ti Maria (Mary's Boy Child)",
+      "artist_name": "Flash Domincii & The Supersonics",
+      "spotify_uri": "https://open.spotify.com/track/4tGtrHbYEbD1euvfnlqDoA",
+      "style_note": "A Nigerian rendition of the classic Caribbean Christmas song, Mary's Boy Child, translated into Yoruba, blending traditional Christmas themes with upbeat West African highlife rhythms."
     },
     {
       "country": "Norway",
@@ -254,7 +262,7 @@
     },
     {
       "country": "United Kingdom",
-      "code": "uk",
+      "code": "gb",
       "track_name": "Last Christmas",
       "artist_name": "Wham!",
       "spotify_uri": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
@@ -265,7 +273,7 @@
       "code": "us",
       "track_name": "White Christmas",
       "artist_name": "Bing Crosby",
-      "spotify_uri": "https://open.spotify.com/track/41onDks2UPbyjer5fMeUWf",
+      "spotify_uri": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
       "style_note": "The definitive sound of the American Christmas, and widely held to be the best selling Christmas song of all time."
     },
     {
