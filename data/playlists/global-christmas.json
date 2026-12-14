@@ -186,8 +186,16 @@
       "code": "mx",
       "track_name": "Tijuana Christmas",
       "artist_name": "The Border Brass and Singers",
-      "spotify_uri": "https://open.spotify.com/track/5TASFJsc9R7Z55bnYBCQto",
+      "spotify_uri": "https://open.spotify.com/track/0rs6nYGqDuAkld6d8zaJww",
       "style_note": "A vintage brass-and-singers postcard of a festive Tijuana. More kitsch than authentic regional representation, which is part of its charm."
+    },
+    {
+      "country": "Mexico",
+      "code": "mx",
+      "track_name": "Amarga Navidad (Bitter Christmas)",
+      "artist_name": "José Alfredo Jiménez",
+      "spotify_uri": "https://open.spotify.com/track/5TASFJsc9R7Z55bnYBCQto",
+      "style_note": "The most famous ranchera Christmas song of them all, written by Mexico's greatest singer-songwriter, the translation says it all: “Bitter Christmas.” And it only gets more heartbreaking from there. The protagonist tells his beloved that “may your cruel goodbye be my Christmas” because he doesn't want her for the New Year."
     },
     {
       "country": "Nigeria",
