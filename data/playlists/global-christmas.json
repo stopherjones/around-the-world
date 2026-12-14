@@ -121,7 +121,7 @@
       "code": "in",
       "track_name": "Aao Tumhen Chand Pe Le Jayen (Let Us Take You to the Moon)",
       "artist_name": "Kishore Kumar",
-      "spotify_uri": "https://open.spotify.com/track/6OZtXGO6o8v4BxwpuPhtdM?si=036dab8a05b94d0b",
+      "spotify_uri": "https://open.spotify.com/track/6OZtXGO6o8v4BxwpuPhtdM",
       "style_note": "From the 1974 Bollywood movie, Shaandaar (Beautiful), one of very few Indian films to celebrate Christmas specifically, the track is often described as the Hindi version of Jingle Bells."
     },
     {
@@ -129,7 +129,7 @@
       "code": "in",
       "track_name": "Christmas Bhanga",
       "artist_name": "Jassi Sidhu",
-      "spotify_uri": "https://open.spotify.com/track/1tQpy1dVnZYsdL3nU9Dc8f?si=036dab8a05b94d0b",
+      "spotify_uri": "https://open.spotify.com/track/1tQpy1dVnZYsdL3nU9Dc8f",
       "style_note": "Taken from Christmas Karma, a film by British filmmaker Gurinder Chadha - a Bollywood-inspired take on the Dickens classic Christmas tale."
     },
     
@@ -276,6 +276,14 @@
       "artist_name": "Lord Kitchener",
       "spotify_uri": "https://open.spotify.com/track/6PkCgo04ixcVBDzrx0qm1c",
       "style_note": "A proper calypso Christmas party from Trinidad's rich seasonal repertoire. Festive, witty and rhythmically irresistible."
+    },
+    {
+      "country": "Ukraine",
+      "code": "ua",
+      "track_name": "Shchedryk",
+      "artist_name": "Crimean Chaber Choir",
+      "spotify_uri": "https://open.spotify.com/track/0y2M8n0YRxVcNh4ml7Y26J",
+      "style_note": "Based on the Ukrainian folk chant Shchedryk by Mykola Leontovych, Carol of the Bells has become one of the most dramatic and recognisable Christmas melodies. The song’s hypnotic four-note pattern has inspired interpretations across every musical genre, from Trans-Siberian Orchestra’s rock version to Pentatonix’s a cappella arrangement."
     },
     {
       "country": "United Kingdom",
