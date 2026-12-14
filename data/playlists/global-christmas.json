@@ -37,6 +37,22 @@
       "style_note": "A favourite Chilean 'villancico' (Christmas carol or song). Arrurrú is an onomatopoeic word mimicking the gentle cooing sound used to soothe a baby to sleep, much like 'hush-a-bye' English."
     },
     {
+      "country": "Colombia",
+      "code": "co",
+      "track_name": "Arbolito de Navidad (Christmas Tree)",
+      "artist_name": "Tito Avila",
+      "spotify_uri": "https://open.spotify.com/track/61L4kAcEWuLitrp3HdCPnK",
+      "style_note": "A classic Colombian Christmas song. The song is often associated with joyful celebrations and is a staple of Colombian Christmas music, blending festive cheer with a lively rhythm."
+    },
+    {
+      "country": "Colombia",
+      "code": "co",
+      "track_name": "Lloro Sonriendo en Navidad (I cry while smiling at Christmas)",
+      "artist_name": "Meridian Brothers feat. Mau Gatiyo",
+      "spotify_uri": "https://open.spotify.com/track/5tsWre3JCrKm1zYpqFkbeN",
+      "style_note": "Colombia's Meridian Brothers have a lot of fun with this strange, cumbia-tainted Christmas tale, with echoes of 'Jingle Bells' and other Christmas classics hinted at, but never allowed to get too recognisable."
+    },
+    {
       "country": "Cuba",
       "code": "cu",
       "track_name": "Havana Santa",
@@ -51,14 +67,6 @@
       "artist_name": "Johnny Ventura y su Combo",
       "spotify_uri": "https://open.spotify.com/track/6Gau5rKadNtM3eQPN4Nyku",
       "style_note": "A lively Dominican merengue Christmas celebration, focusing on dancing, drinking rum, and enjoying midnight sancocho with loved ones until sunrise."
-    },
-    {
-      "country": "Colombia",
-      "code": "co",
-      "track_name": "Lloro Sonriendo en Navidad (I cry while smiling at Christmas)",
-      "artist_name": "Meridian Brothers feat. Mau Gatiyo",
-      "spotify_uri": "https://open.spotify.com/track/5tsWre3JCrKm1zYpqFkbeN",
-      "style_note": "Colombia's Meridian Brothers have a lot of fun with this strange, cumbia-tainted Christmas tale, with echoes of 'Jingle Bells' and other Christmas classics hinted at, but never allowed to get too recognisable."
     },
     {
       "country": "Finland",
