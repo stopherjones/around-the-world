@@ -5,6 +5,14 @@
   "theme": "christmas",
   "tracks": [
     {
+      "country": "Argentina",
+      "code": "ar",
+      "track_name": "Llegó la Navidad",
+      "artist_name": "TRÍADA",
+      "spotify_uri": "https://open.spotify.com/track/1io06RwxABTmO6vByT73ci",
+      "style_note": "A dreamy acoustic cover of Walking in a Winter Wonderland from this Argentinian Bossa Nova trio."
+    },
+    {
       "country": "Australia",
       "code": "au",
       "track_name": "White Wine in the Sun",
