@@ -182,6 +182,14 @@
       "style_note": "A playful ska Christmas melody, drawing on Britain's long love affair with Jamaican musical styles."
     },
     {
+      "country": "Lebanon",
+      "code": "jm",
+      "track_name": "Eid El Dene",
+      "artist_name": "Fairuz",
+      "spotify_uri": "https://open.spotify.com/track/6yVoWU88g9uM2tQQVtokaD",
+      "style_note": "Eid El Dene (عيد الدني, literally 'The Feast of the World') is a Lebanese Arabic New Year's Eve song by Fairuz, set to the traditional German melody of O Tannenbaum. The lyrics describe a cozy winter evening at home, wishing for a fresh start for people in a the new year."
+    },
+    {
       "country": "Mexico",
       "code": "mx",
       "track_name": "Santa Cumbia",
