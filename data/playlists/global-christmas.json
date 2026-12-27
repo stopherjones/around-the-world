@@ -173,13 +173,14 @@
       "spotify_uri": "https://open.spotify.com/track/1rrw3D4IBr9ZzHXF3QmCDn",
       "style_note": "A Jamaican reggae detour, with the relaxed rhythmic feel that makes even a Christmas song sound like a warm afternoon."
     },
+  
     {
-      "country": "Jamaica",
-      "code": "jm",
-      "track_name": "Jingle Dread",
-      "artist_name": "Baked A La Ska",
-      "spotify_uri": "https://open.spotify.com/track/4wI9XMNkN9TCvcL2Q78Vs2",
-      "style_note": "A playful ska Christmas melody, drawing on Britain's long love affair with Jamaican musical styles."
+      "country": "Japan",
+      "code": "jp",
+      "track_name": "Koibito ga Santa Claus",
+      "artist_name": "Yumi Matsutoya",
+      "spotify_uri": "https://open.spotify.com/track/7K1w8pMu2MeXgU3FPqwxbR",
+      "style_note": "A beloved Japanese Christmas staple. The song evokes a fun and light mood that Christmas brings: a playful contrast to more traditional and intimate tunes."
     },
     {
       "country": "Lebanon",
