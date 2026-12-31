@@ -352,6 +352,14 @@
     },
     
     {
+      "country": "Vatican City",
+      "code": "va",
+      "track_name": "Quem vidistis, pastores – Dicite, quidnam vidistis (Whom have you seen, shepherds? – Tell us, what have you seen?)",
+      "artist_name": "Sistine Chapel Choir",
+      "spotify_uri": "https://open.spotify.com/track/42nNBVQDCy9KqSbqSgbtSk",
+      "style_note": "Spanish Renaissance composer Tomás Luis de Victoria's 1572 Christmas motet brings the shepherds' Bethlehem dialogue to life with radiant six-voice polyphony."
+    },
+    {
       "country": "Venezuela",
       "code": "ve",
       "track_name": "El Burrito de Belén (The Little Donkey of Bethlehem)",
